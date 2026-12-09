@@ -38,7 +38,8 @@ A native Windows 10/11 memory monitoring and cleaning utility built in Rust with
   - **Portable Mode**: store `memreduct.json` beside the executable instead of `%APPDATA%\MemReduct\memreduct.json`.
 
 ## Screenshot
-<img width="362" height="476" alt="image" src="https://github.com/user-attachments/assets/8a983233-d356-42d9-804d-e1079ee17797" />
+<img width="362" height="476" alt="image" src="https://github.com/user-attachments/assets/8a983233-d356-42d9-804d-e1079ee17797" /> <img width="228" height="259" alt="image" src="https://github.com/user-attachments/assets/6f964e31-a56a-4b7a-a7ff-c5f155b717e5" />
+
 
 
 ## Project Structure

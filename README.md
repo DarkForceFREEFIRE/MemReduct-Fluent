@@ -120,3 +120,11 @@ Cleaning system working sets, standby lists, modified lists, and volume file cac
 ## License
 
 This project is inspired by Mem Reduct, which is licensed under the GNU General Public License v3.0 (GPL-3.0). If you distribute binaries or modified source code, ensure compliance with the applicable licenses of upstream dependencies and reference projects.
+
+```
+
+          /\_/\
+         ( ^.^ )
+         (")_(")    ¡Meeeww! Thank you for taking some time to read this 🐾
+
+```

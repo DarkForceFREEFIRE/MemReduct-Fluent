@@ -37,6 +37,10 @@ A native Windows 10/11 memory monitoring and cleaning utility built in Rust with
   - **Start with Windows** integration via `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` with optional `--minimized` launch.
   - **Portable Mode**: store `memreduct.json` beside the executable instead of `%APPDATA%\MemReduct\memreduct.json`.
 
+## Screenshot
+<img width="362" height="476" alt="image" src="https://github.com/user-attachments/assets/8a983233-d356-42d9-804d-e1079ee17797" />
+
+
 ## Project Structure
 
 ```text
